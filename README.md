@@ -4,7 +4,9 @@ BSc Computer Science student at the University of Botswana, applying to MSc prog
 
 I'm interested in applying machine learning and AI to real-world problems in other domains, particularly ecology and biology.
 
-📄 My research: *"Intra-African Geographic Domain Shift in Wildlife Camera Trap Species Classification"* — preprint on [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.06.24.734283v2), submitted to PCI Ecology.
+📄 My research: *"“Intra-African Geographic Domain Shift in Wildlife 
+Camera Trap Species Classification: A Comparative Study of Supervised and Zero-Shot Foundation 
+Models."* — preprint on [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.06.24.734283v2), submitted to PCI Ecology.
 
 🌱 Interests: computer vision, domain adaptation, foundation models, computational ecology, computational biology
 
